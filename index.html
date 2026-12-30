@@ -78,7 +78,7 @@ const words=['সবার চোখে','সবার ফোনে','সবা�
 <script>
 {const put=(name,el)=>{if(!el)return;const i=new Image();i.onload=()=>{i.alt=el.getAttribute('aria-label')||'';i.style.cssText='width:100%;max-width:440px;border-radius:22px;display:block;margin:auto';if(el.closest('.row'))i.style.flex='1 1 260px';el.replaceWith(i)};i.src=name+'.jpg?t='+Math.floor(Date.now()/600000)};
 put('home',document.querySelector('.art>svg'));
-['social','brand','ads','local'].forEach((n,k)=>put(n,document.querySelectorAll('.row>svg')[k]))}
+['social','branding','ad','local'].forEach((n,k)=>put(n,document.querySelectorAll('.row>svg')[k]))}
 </script>
 <script>
 {const g=i=>document.getElementById(i),set=o=>{g('side').classList.toggle('open',o);g('shade').classList.toggle('open',o);g('menu').setAttribute('aria-expanded',o)};
